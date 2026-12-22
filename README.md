@@ -1,21 +1,12 @@
-VillageConnect
+# VillageConnect
 
-VillageConnect is a community engagement platform designed to bridge the gap between citizens and local authorities. The platform enables villagers to report local issues, share community updates, access important information, and participate in the development of their village through a simple digital interface.
+VillageConnect is a Base44 prototype for reporting local issues and sharing community announcements.
 
-Features
-Report and track local issues
-Community announcements and updates
-Citizen participation and feedback
-Easy-to-use dashboard
-Mobile-friendly design
-Tech Stack
-Base44
-HTML, CSS, JavaScript
-Responsive UI Design
-Goal
+[Open VillageConnect](https://village-connect-55ea1e0b.base44.app/) · Sign-in required
 
-To empower rural communities by providing a centralized digital platform for communication, transparency, and collaborative village development.
+## Two ways to use it
 
-Live Demo: https://village-connect-55ea1e0b.base44.app
+- **Issue reporting** lets a resident raise a specific problem, such as a broken streetlight, and follow its progress.
+- **Community announcements** give residents a shared place to find updates that affect the wider village.
 
-Author: Mayur Patil 🚀
+This repository documents the project. The application runs on Base44, which manages sign-in and hosting. No application source is distributed here.
